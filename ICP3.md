@@ -1,0 +1,6 @@
+![](https://github.com/saishivareddyvootukuru/desktop-tutorial/blob/master/ICP3/Module2_ICP3_que1.py)
+![](https://github.com/saishivareddyvootukuru/desktop-tutorial/blob/master/ICP3/OUTPUT1.PNG)
+![](https://github.com/saishivareddyvootukuru/desktop-tutorial/blob/master/ICP3/Module2_ICP3_ques2.py)
+![](https://github.com/saishivareddyvootukuru/desktop-tutorial/blob/master/ICP3/OUTPUT2.PNG)
+![](https://github.com/saishivareddyvootukuru/desktop-tutorial/blob/master/ICP3/Module2_ICP3_ques3.py)
+![](https://github.com/saishivareddyvootukuru/desktop-tutorial/blob/master/ICP3/Output3.PNG)
