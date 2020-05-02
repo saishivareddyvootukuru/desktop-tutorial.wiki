@@ -1,0 +1,6 @@
+![](https://github.com/saishivareddyvootukuru/desktop-tutorial/blob/master/ICP6/untitled18.py)
+![](https://github.com/saishivareddyvootukuru/desktop-tutorial/blob/master/ICP6/output2.PNG)
+![](https://github.com/saishivareddyvootukuru/desktop-tutorial/blob/master/ICP6/untitled21.py)
+![](https://github.com/saishivareddyvootukuru/desktop-tutorial/blob/master/ICP6/output3.PNG)
+![](https://github.com/saishivareddyvootukuru/desktop-tutorial/blob/master/ICP6/untitled22.py)
+![](https://github.com/saishivareddyvootukuru/desktop-tutorial/blob/master/ICP6/output4.PNG)
